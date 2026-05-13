@@ -105,7 +105,3 @@ For a larger application, separate UI models could be useful when presentation
 requirements diverge from domain/data models. In this exercise, the displayed
 fields map directly to the editable user data, so introducing a separate UI
 model would add an extra transformation layer without a current need.
-
-```
-
-```
