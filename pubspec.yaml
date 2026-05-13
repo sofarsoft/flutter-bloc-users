@@ -1,0 +1,28 @@
+name: users_list_app
+description:
+  "A small Flutter app for browsing and editing a mocked list of users."
+publish_to: "none"
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.10.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_bloc: ^9.1.1
+  freezed_annotation: ^3.1.0
+  mocked_user_api:
+    path: packages/mocked_user_api
+  user_api:
+    path: packages/user_api
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  freezed: ^3.2.5
+  build_runner: ^2.15.0
+
+flutter:
+  uses-material-design: true

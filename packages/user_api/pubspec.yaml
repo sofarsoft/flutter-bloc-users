@@ -1,0 +1,17 @@
+name: user_api
+description: Shared API contract and DTOs for User domain.
+version: 1.0.0
+publish_to: "none"
+
+environment:
+  sdk: ">=3.10.0 <4.0.0"
+
+dependencies:
+  freezed_annotation: ^3.1.0
+  json_annotation: ^4.11.0
+
+dev_dependencies:
+  lints: ^6.0.0
+  json_serializable: ^6.13.2
+  freezed: ^3.2.5
+  build_runner: ^2.15.0
